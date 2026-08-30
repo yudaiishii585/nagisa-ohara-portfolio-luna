@@ -2,9 +2,11 @@
 
 大原凪紗さんのモデル・女優としての歩みと、これからの表現を紹介するエディトリアルポートフォリオです。
 
-## URL
+## 公開URL
 
-- GitHub: https://github.com/yudaiishii585/nagisa-ohara-portfolio-luna
+https://yudaiishii585.github.io/nagisa-ohara-portfolio-luna/
+
+GitHub Pages（`gh-pages` ブランチ）で公開しています。ソースは `main` ブランチです。
 
 ## Creative credit
 
