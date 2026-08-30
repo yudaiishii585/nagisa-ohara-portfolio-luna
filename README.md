@@ -4,7 +4,7 @@
 
 ## URL
 
-- GitHub: https://github.com/yudaiishii585/nagisa-ohara-portfolio
+- GitHub: https://github.com/yudaiishii585/nagisa-ohara-portfolio-luna
 
 ## Creative credit
 
